@@ -7,7 +7,7 @@ cask "gesturehub" do
   desc "Multi-touch Simulator hub, 3D foldable stage, and MCP v2 automation suite"
   homepage "https://froloth.github.io/GestureHub/"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "GestureHub.app"
   binary "#{appdir}/GestureHub.app/Contents/MacOS/gesturectl"
