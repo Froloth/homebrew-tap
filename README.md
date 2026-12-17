@@ -6,6 +6,7 @@ Official Homebrew tap for **GestureHub** (macOS app) and **gesturectl** (CLI & M
 
 ```bash
 brew tap froloth/tap
+brew trust froloth/tap   # Required on Homebrew 5+ for third-party taps
 ```
 
 ### Install `GestureHub.app` (Desktop App + `gesturectl` + `gesturectl-remote`)
