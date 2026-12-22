@@ -1,8 +1,8 @@
 class Hyperbuild < Formula
   desc "Distributed LLVM CAS, actool/ibtool caching, and multi-tenant Xcode build engine"
   homepage "https://froloth.github.io/HyperSwiftBuild/"
-  url "https://github.com/Froloth/HyperSwiftBuild/releases/download/v0.2.0/hyperbuild-0.2.0-macos-arm64.tar.gz"
-  sha256 "b9db2723713ab57d8268117721501d32a9c5490832d56d7af17602193763ece3"
+  url "https://github.com/Froloth/HyperSwiftBuild/releases/download/v0.3.0/hyperbuild-0.3.0-macos-arm64.tar.gz"
+  sha256 "659e78062edd1ce30b4537d81653016d8a1ad83f32d70f11942f69c17ac9464f"
   license "Apache-2.0"
   head "https://github.com/Froloth/HyperSwiftBuild.git", branch: "main"
 
@@ -24,6 +24,6 @@ class Hyperbuild < Formula
   end
 
   test do
-    assert_match "hyperbuild 0.2.0", shell_output("#{bin}/hyperbuild version")
+    assert_match "hyperbuild 0.3.0", shell_output("#{bin}/hyperbuild version")
   end
 end
