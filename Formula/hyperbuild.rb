@@ -2,8 +2,8 @@ class Hyperbuild < Formula
   desc "Distributed LLVM CAS, actool/ibtool caching, and multi-tenant Xcode build engine"
   homepage "https://froloth.github.io/HyperSwiftBuild/"
   url "https://github.com/Froloth/HyperSwiftBuild/releases/download/v0.2.0/hyperbuild-0.2.0-macos-arm64.tar.gz"
-  sha256 "5efb09c10a5632f7633b0c1823eb9f2c04a1f84a84e0d5dc275178fe8af87449"
-  license "GPL-3.0-only"
+  sha256 "b9db2723713ab57d8268117721501d32a9c5490832d56d7af17602193763ece3"
+  license "Apache-2.0"
   head "https://github.com/Froloth/HyperSwiftBuild.git", branch: "main"
 
   depends_on arch: :arm64
