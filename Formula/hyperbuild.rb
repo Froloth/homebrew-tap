@@ -1,8 +1,8 @@
 class Hyperbuild < Formula
   desc "Distributed LLVM CAS, cold-build RBE, actool/ibtool caching, and multi-IDE/Agent Xcode build engine"
   homepage "https://froloth.github.io/HyperSwiftBuild/"
-  url "https://github.com/Froloth/HyperSwiftBuild/releases/download/v0.5.0/hyperbuild-0.5.0-macos-arm64.tar.gz"
-  sha256 "ee31df40ddf51818aaac237f48569a14219696c513f4d3036f4b9b92ef2e8059"
+  url "https://github.com/Froloth/HyperSwiftBuild/releases/download/v0.5.1/hyperbuild-0.5.1-macos-arm64.tar.gz"
+  sha256 "eda3d74e6c3dbfd49ff8142b86530d1ea233b5b1ed93f7cddb242ccad78b86ba"
   license "Apache-2.0"
   head "https://github.com/Froloth/HyperSwiftBuild.git", branch: "main"
 
@@ -26,6 +26,6 @@ class Hyperbuild < Formula
   end
 
   test do
-    assert_match "hyperbuild 0.5.0", shell_output("#{bin}/hyperbuild version")
+    assert_match "hyperbuild 0.5.1", shell_output("#{bin}/hyperbuild version")
   end
 end
